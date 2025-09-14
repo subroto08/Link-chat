@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941869930514",
+    "project_id": "link-chat-e6f4f",
+    "storage_bucket": "link-chat-e6f4f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941869930514:android:0a21c40020f9f9a40520cb",
+        "android_client_info": {
+          "package_name": "com.example.link_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAGXbgafJEPgtd7gbvlectHNKVupcBPQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
